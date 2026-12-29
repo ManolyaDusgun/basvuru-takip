@@ -11,7 +11,7 @@
 ## Çalıştırma
 Python 3.8 veya üstü yeterli, ek paket gerekmez.
 
-    python basvuru.py
+    python3 basvuru.py
 
 ## Geliştirme fikirleri
 - Kayıt silme
